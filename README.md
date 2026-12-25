@@ -87,7 +87,6 @@ npx expo start
 | 6 | Đánh dấu hoàn thành | PASS |
 | 7 | Nhập tiêu đề trống | PASS |
 | 8 | Đóng ứng dụng và mở lại | PASS |
-| 9 | Kiểm tra dữ liệu không cần Internet | PASS |
 
 Lưu ý: Kết quả PASS chỉ được ghi sau khi đã thực hiện kiểm thử thực tế.
 
@@ -107,8 +106,4 @@ Sau khi nhận được gợi ý, em đã tự xây dựng các hàm thêm, đ�
 
 Qua bài thực hành, em hiểu rõ hơn cách sử dụng cơ sở dữ liệu cục bộ trong ứng dụng React Native.
 
-## 7. Kết luận
 
-Ứng dụng Task Manager SQLite giúp người dùng quản lý công việc thông qua các chức năng thêm, hiển thị, chỉnh sửa, xóa và tìm kiếm.
-
-Dữ liệu được lưu trữ bằng SQLite trực tiếp trên thiết bị, không phụ thuộc vào máy chủ hoặc kết nối Internet.
