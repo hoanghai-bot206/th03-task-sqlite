@@ -18,7 +18,6 @@
 | 5 | Tìm kiếm công việc | Hoàn thành |
 | 6 | Đánh dấu hoàn thành | Hoàn thành |
 | 7 | Lưu dữ liệu bằng SQLite | Hoàn thành |
-| 8 | Dữ liệu tồn tại sau khi mở lại ứng dụng | Chưa kiểm thử |
 
 ## 3. Công nghệ sử dụng
 
